@@ -11,7 +11,7 @@ use opf_models::error::{ErrorKind, Module as ModuleError};
 use opf_models::event::Event;
 use opf_models::{
     metadata::{Arg, Args},
-    Target,
+    Target, TargetType,
 };
 
 use crate::CompiledModule;
@@ -39,6 +39,10 @@ impl CompiledModule for LinkedinSearch {
             Arg::new("target", false, false, None),
             Arg::new("limit", false, true, Some("10".to_string())),
         ]
+    }
+
+    fn target_type(&self) -> TargetType {
+        TargetType::Company
     }
 
     async fn run(

@@ -2,9 +2,9 @@
 
 **operative framework** is a digital investigation framework, you can interact with multiple targets, execute multiple modules, create links with target, export rapport to PDF file, add note to target or results, interact with RESTFul API, write your own modules.
 
-#### DOWNLOAD LATEST RELEASE
+# stde
 
-https://github.com/graniet/operative-framework/releases
+https://github.com/graniet/stde/releases
 
 #### USE CASE
 
@@ -18,4 +18,4 @@ https://github.com/graniet/operative-framework/releases
 
 [Les numéros de personnalités politiques « aspirés » sur WhatsApp](https://www.lepoint.fr/high-tech-internet/les-numeros-de-personnalites-politiques-aspires-sur-whatsapp-24-07-2019-2326637_47.php)
 
-[Nouvelle version d’Operative framework, un outil d’investigation numérique](https://www.zataz.com/operative-framework/)
+[Nouvelle version d’Operative framework, un outil d’investigation numérique](https://www.zataz.com/stde/)

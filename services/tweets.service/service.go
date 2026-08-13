@@ -1,6 +1,6 @@
-// AUTHOR: 	TRISTAN GRANIER
-// RESUME: 	This service get last tweets for configured username
-// 			every 3 hours, you can send results to web server.
+//	AUTHOR	:	TRISTAN GRANIER
+//	RESUME	:	This service get last tweets for configured username
+//	TIME	:	Every 3 hours
 package tweets_service
 
 import (

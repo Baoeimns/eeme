@@ -91,7 +91,7 @@ func (module *InstagramFollowers) Start(){
 				follower.FullName,
 			})
 			result := session.TargetResults{
-				Header: "Username" + separator + "Fullname",
+				Header: "username" + separator + "full_name",
 				Value: follower.Username + separator + follower.FullName,
 			}
 			target.Save(module, result)
